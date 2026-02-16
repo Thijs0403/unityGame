@@ -55,6 +55,12 @@ public class Zombie : MonoBehaviour
             {
                 AttackPlayer();
             }
+
+            if (currentHealth <= 0)
+            {
+                // De zombie wordt uit de scene verwijderd
+                Destroy(gameObject);
+            }
         }
         else
         {
